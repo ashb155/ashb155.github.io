@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ArrowUpRight, Moon, Sun } from 'lucide-react';
-import { GithubSideRails } from './components/GithubSideRails';
+import { GithubMobileStrip, GithubSideRails } from './components/GithubSideRails';
 import {
   ACHIEVEMENTS,
   EDUCATION,
@@ -194,6 +194,8 @@ export function App() {
             </div>
           </div>
         </section>
+
+        <GithubMobileStrip />
 
         {/* Experience */}
         <section id="experience" className="block">
