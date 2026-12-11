@@ -572,7 +572,8 @@ button {
 .entry-meta {
   display: flex;
   justify-content: space-between;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 4px 10px;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.74rem;
   color: var(--text-muted);
@@ -720,7 +721,8 @@ button {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 6px 12px;
   padding: 12px 14px;
   border-radius: 8px;
   border: 1px solid var(--border);
@@ -760,7 +762,7 @@ button {
 @media (max-width: 720px) {
   .intro-grid {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 24px;
   }
 
   .intro-photo-wrap {
@@ -769,14 +771,50 @@ button {
   }
 
   .intro-avatar {
-    width: 200px;
-    height: 200px;
+    width: 176px;
+    height: 176px;
   }
 }
 
 @media (max-width: 640px) {
+  .wrap {
+    padding: 0 18px;
+  }
+
   .topnav {
     display: none;
+  }
+
+  .intro {
+    padding: 36px 0 44px;
+  }
+
+  .intro-avatar {
+    width: 156px;
+    height: 156px;
+    border-radius: 14px;
+  }
+
+  .intro-links {
+    gap: 10px 14px;
+  }
+
+  .block {
+    padding: 36px 0;
+  }
+
+  .exp-list {
+    gap: 28px;
+  }
+
+  .exp-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+  }
+
+  .exp-logo.is-wide {
+    height: 42px;
   }
 
   .exp-row-top {
@@ -788,10 +826,25 @@ button {
     align-items: flex-start;
   }
 
-  .two-col,
-  .kv-row,
+  .two-col {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .kv-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
   .contact-grid {
     grid-template-columns: 1fr;
-    gap: 8px;
+    gap: 10px;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 24px 0 36px;
   }
 }
